@@ -1,0 +1,8 @@
+{
+  "filename": "FDb.InfiniumMethylation.hg19_2.2.0.tar.gz",
+  "maintainer": "Tim Triche, Jr. <tim.triche@gmail.com>",
+  "package": "FDb.InfiniumMethylation.hg19",
+  "source_ver": "src/contrib/FDb.InfiniumMethylation.hg19_2.2.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/FDb.InfiniumMethylation.hg19_2.2.0.tar.gz",
+  "version": "2.2.0"
+}
